@@ -30,9 +30,9 @@ screenshot-capture/
 ├── screenshot.js
 ├── screenshot.css
 └── icons/
-    ├── icon16.png
-    ├── icon48.png
-    └── icon128.png
+    ├── ss1.png
+    ├── ss2.png
+    └── ss3.png
 
 
 ## Usage

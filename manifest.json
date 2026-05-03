@@ -1,0 +1,38 @@
+{
+  "manifest_version": 3,
+  "name": "Screenshot Capture",
+  "version": "1.0.0",
+  "description": "Take screenshots of any webpage with Ctrl+Shift+S",
+  
+  "permissions": ["activeTab", "storage"],
+  
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  
+  "commands": {
+    "take-screenshot": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+S",
+        "mac": "MacCtrl+Shift+S"
+      },
+      "description": "Capture screenshot of current tab"
+    }
+  },
+  
+  "action": {
+    "default_title": "Take Screenshot",
+    "default_icon": {
+      "16": "icons/ss3.png",
+      "48": "icons/ss3.png",
+      "128": "icons/ss3.png"
+    }
+  },
+  
+  "icons": {
+    "16": "icons/ss1.png",
+    "48": "icons/ss2.png",
+    "128": "icons/ss3.png"
+  }
+}

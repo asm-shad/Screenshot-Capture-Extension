@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Screenshot Preview</title>
+  <link rel="stylesheet" href="screenshot.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>📸 Screenshot Captured</h1>
+      <div class="actions">
+        <button id="downloadBtn" class="btn btn-primary">💾 Download PNG</button>
+        <button id="closeBtn" class="btn btn-secondary">✕ Close</button>
+      </div>
+    </div>
+    
+    <div class="preview-area">
+      <img id="screenshotImg" alt="Screenshot preview">
+      <div id="loadingMsg" class="loading-message">Loading screenshot...</div>
+    </div>
+    
+    <div class="footer">
+      <p class="info">Screenshot captured via keyboard shortcut (Ctrl+Shift+S)</p>
+    </div>
+  </div>
+  
+  <script src="screenshot.js"></script>
+</body>
+</html>
